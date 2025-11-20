@@ -47,13 +47,13 @@ tempfile = "3"
 #    "dev-tools/wasi-test",
 #]
 
-[patch.crates-io]
-cc = { path = "." }
+# [patch.crates-io]
+# cc = { path = "." }
 
 [lints.rust]
 unexpected_cfgs = { level = "allow", check-cfg = ['cfg(disable_clang_cl_tests)'] }
 
-[profile.release]
-opt-level = 3 # Or "s" or "z" for different optimization goals
-lto = true
+# [profile.release]
+# opt-level = 3 # Or "s" or "z" for different optimization goals
+# lto = true
 
